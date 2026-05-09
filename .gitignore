@@ -1,0 +1,5 @@
+srv
+clt
+*.o
+*.out
+*.swp

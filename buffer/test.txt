@@ -1,0 +1,5 @@
+Bonjour,
+
+Ce fichier est crée pour tester les fonctions de buffer.c
+
+Au revoir et merci.
